@@ -1,0 +1,34 @@
+{
+  "ingestion": {
+    "accepted": 16,
+    "duplicate": 1,
+    "conflict": 0,
+    "invalid": 0,
+    "late": 2
+  },
+  "quarantine": [],
+  "twins": [
+    {
+      "machine_id": "motor-02",
+      "latest_event_at": "2026-01-01T00:01:10+00:00",
+      "status": "stopped",
+      "readings": 8,
+      "stopped_readings": 1,
+      "rolling_temperature_c": 87.77,
+      "rolling_vibration_mm_s": 6.18,
+      "risk_score": 95.66,
+      "review_recommended": true
+    },
+    {
+      "machine_id": "press-01",
+      "latest_event_at": "2026-01-01T00:01:10+00:00",
+      "status": "running",
+      "readings": 8,
+      "stopped_readings": 0,
+      "rolling_temperature_c": 62.29,
+      "rolling_vibration_mm_s": 1.34,
+      "risk_score": 0,
+      "review_recommended": false
+    }
+  ]
+}
