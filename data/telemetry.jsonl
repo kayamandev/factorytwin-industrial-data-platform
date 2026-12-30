@@ -1,0 +1,17 @@
+{"event_id": "press-01-0", "machine_id": "press-01", "timestamp": "2026-01-01T00:00:00+00:00", "temperature_c": 61.09, "vibration_mm_s": 1.68, "status": "running"}
+{"event_id": "press-01-2", "machine_id": "press-01", "timestamp": "2026-01-01T00:00:20+00:00", "temperature_c": 59.11, "vibration_mm_s": 1.43, "status": "running"}
+{"event_id": "press-01-1", "machine_id": "press-01", "timestamp": "2026-01-01T00:00:10+00:00", "temperature_c": 62.06, "vibration_mm_s": 1.62, "status": "running"}
+{"event_id": "motor-02-1", "machine_id": "motor-02", "timestamp": "2026-01-01T00:00:10+00:00", "temperature_c": 61.65, "vibration_mm_s": 1.27, "status": "running"}
+{"event_id": "motor-02-0", "machine_id": "motor-02", "timestamp": "2026-01-01T00:00:00+00:00", "temperature_c": 62.84, "vibration_mm_s": 1.37, "status": "running"}
+{"event_id": "motor-02-2", "machine_id": "motor-02", "timestamp": "2026-01-01T00:00:20+00:00", "temperature_c": 61.99, "vibration_mm_s": 1.35, "status": "running"}
+{"event_id": "press-01-3", "machine_id": "press-01", "timestamp": "2026-01-01T00:00:30+00:00", "temperature_c": 61.01, "vibration_mm_s": 1.39, "status": "running"}
+{"event_id": "motor-02-3", "machine_id": "motor-02", "timestamp": "2026-01-01T00:00:30+00:00", "temperature_c": 62.39, "vibration_mm_s": 1.77, "status": "running"}
+{"event_id": "press-01-4", "machine_id": "press-01", "timestamp": "2026-01-01T00:00:40+00:00", "temperature_c": 60.61, "vibration_mm_s": 1.8, "status": "running"}
+{"event_id": "motor-02-4", "machine_id": "motor-02", "timestamp": "2026-01-01T00:00:40+00:00", "temperature_c": 59.25, "vibration_mm_s": 1.69, "status": "running"}
+{"event_id": "press-01-5", "machine_id": "press-01", "timestamp": "2026-01-01T00:00:50+00:00", "temperature_c": 62.5, "vibration_mm_s": 1.29, "status": "running"}
+{"event_id": "motor-02-5", "machine_id": "motor-02", "timestamp": "2026-01-01T00:00:50+00:00", "temperature_c": 88.82, "vibration_mm_s": 6.04, "status": "running"}
+{"event_id": "press-01-6", "machine_id": "press-01", "timestamp": "2026-01-01T00:01:00+00:00", "temperature_c": 62.82, "vibration_mm_s": 1.33, "status": "running"}
+{"event_id": "motor-02-6", "machine_id": "motor-02", "timestamp": "2026-01-01T00:01:00+00:00", "temperature_c": 88.16, "vibration_mm_s": 6.23, "status": "running"}
+{"event_id": "press-01-7", "machine_id": "press-01", "timestamp": "2026-01-01T00:01:10+00:00", "temperature_c": 61.56, "vibration_mm_s": 1.39, "status": "running"}
+{"event_id": "motor-02-7", "machine_id": "motor-02", "timestamp": "2026-01-01T00:01:10+00:00", "temperature_c": 86.33, "vibration_mm_s": 6.26, "status": "stopped"}
+{"event_id": "press-01-0", "machine_id": "press-01", "timestamp": "2026-01-01T00:00:00+00:00", "temperature_c": 61.09, "vibration_mm_s": 1.68, "status": "running"}
